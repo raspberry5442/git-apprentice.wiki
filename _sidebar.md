@@ -1,1 +1,1 @@
-sidebar test
+## Getting Started
